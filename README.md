@@ -38,6 +38,7 @@ flowchart LR
 
 ```text
 fuels-platform/
+├── .github/workflows/deploy.yml # fichier de config yml (Github action) pour la CD sur VPS
 ├── airflow_orchestrator/        # Orchestration (Airflow)
 │   └── dags/
 │       ├── ingest_and_build_data.py   # Le DAG : ingestion API + DBT (via Cosmos)

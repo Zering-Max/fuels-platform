@@ -14,6 +14,7 @@ dbt_pipeline/src
 dbt_pipeline/.python-version
 dbt_pipeline/pyproject.toml
 dbt_pipeline/uv.lock
+dbt_pipeline/sqlfluff.ini
 
 # STREAMLIT
 ## Python-generated files

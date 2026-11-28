@@ -1,16 +1,16 @@
 SELECT
-  id,
-  (latitude / 100000) AS latitude,
-  (longitude / 100000) AS longitude,
-  cp,
-  adresse,
-  ville,
-  prix_Gazole,
-  prix_SP95,
-  prix_E85,
-  prix_GPLc,
-  prix_E10,
-  prix_SP98,
-  carburants_disponibles
+    id,
+    cp,
+    adresse,
+    ville,
+    prix_gazole,
+    prix_sp95,
+    prix_e85,
+    prix_gplc,
+    prix_e10,
+    prix_sp98,
+    carburants_disponibles,
+    (latitude / 100000) AS latitude,
+    (longitude / 100000) AS longitude
 
 FROM {{ ref('stg_fuels_stations_data') }}
