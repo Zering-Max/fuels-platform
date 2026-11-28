@@ -1,0 +1,15 @@
+# .github/workflows/deploy.yml
+name: deploy-vps
+on:
+  push:
+    branches: [main]
+
+jobs:
+  deploy:
+    runs-on: self-hosted        # executed on VPS
+    steps:
+      - name: Update repo github & docker re-deployment
+        run: |
+          cd ~/fuels-platform
+          git pull
+          docker compose up -d --build
