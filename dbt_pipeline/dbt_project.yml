@@ -35,5 +35,3 @@ models:
       +materialized: view
     marts:
       +materialized: table
-  dbt_project_evaluator:
-    +schema: audit
